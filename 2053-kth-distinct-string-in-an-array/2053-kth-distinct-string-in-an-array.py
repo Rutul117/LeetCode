@@ -19,4 +19,3 @@ class Solution:
             return distinct_strings[k - 1]
         else:
             return ""
-
